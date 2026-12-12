@@ -1,0 +1,7 @@
+fold,method,unique_states,convergence_rate,mean_input_similarity
+0,Hebbian shared,4,1.0,0.7431640625
+0,Centered shared,2,1.0,0.7408203125
+1,Hebbian shared,2,1.0,0.7880859375
+1,Centered shared,2,1.0,0.79443359375
+2,Hebbian shared,2,1.0,0.749267578125
+2,Centered shared,2,1.0,0.746337890625

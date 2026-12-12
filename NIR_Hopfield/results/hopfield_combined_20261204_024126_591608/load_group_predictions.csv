@@ -1,0 +1,637 @@
+width,height,groups_per_class,repeat,method,k,fold,group_id,culture,prediction
+16,8,2,0,Direct 1-NN,0,0,walters_10196,Russian,Unknown
+16,8,2,0,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,0,Direct 1-NN,0,0,walters_38328,Ethiopian,Ethiopian
+16,8,2,0,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,0,Direct 1-NN,0,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,0,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,2,0,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,0,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,2,0,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,2,0,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+16,8,2,0,Direct 1-NN,0,2,walters_40130,Russian,Russian
+16,8,2,0,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+16,8,2,0,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,0,Explicit prototypes,1,0,walters_10196,Russian,Ethiopian
+16,8,2,0,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,0,Explicit prototypes,1,0,walters_38328,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,1,0,walters_40501,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,1,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,0,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,1,1,walters_4308,Russian,Russian
+16,8,2,0,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,2,0,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+16,8,2,0,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,2,0,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,2,0,walters_10196,Russian,Ethiopian
+16,8,2,0,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,0,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+16,8,2,0,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,2,0,Explicit prototypes,2,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,0,Explicit prototypes,2,1,walters_342,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,2,1,walters_4308,Russian,Russian
+16,8,2,0,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,2,1,zvoda_work_90,Russian,Unknown
+16,8,2,0,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+16,8,2,0,Explicit prototypes,2,2,walters_40130,Russian,Unknown
+16,8,2,0,Explicit prototypes,2,2,walters_5751,Ethiopian,Ethiopian
+16,8,2,0,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,0,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,2,0,Recall + 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,0,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,2,0,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,0,Recall + 1-NN,0,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,0,Recall + 1-NN,0,1,walters_342,Ethiopian,Unknown
+16,8,2,0,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,0,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+16,8,2,0,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,2,0,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,2,0,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,2,0,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,2,0,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+16,8,2,1,Direct 1-NN,0,0,walters_10196,Russian,Unknown
+16,8,2,1,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,1,Direct 1-NN,0,0,walters_38328,Ethiopian,Unknown
+16,8,2,1,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,1,Direct 1-NN,0,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,1,Direct 1-NN,0,1,walters_342,Ethiopian,Unknown
+16,8,2,1,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,1,Direct 1-NN,0,1,walters_6357,Ethiopian,Russian
+16,8,2,1,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,2,1,Direct 1-NN,0,2,walters_27152,Ethiopian,Ethiopian
+16,8,2,1,Direct 1-NN,0,2,walters_40130,Russian,Unknown
+16,8,2,1,Direct 1-NN,0,2,walters_5751,Ethiopian,Ethiopian
+16,8,2,1,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,1,0,walters_10196,Russian,Ethiopian
+16,8,2,1,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,1,0,walters_38328,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,1,0,walters_40501,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,1,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,1,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+16,8,2,1,Explicit prototypes,1,1,walters_6357,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,2,1,Explicit prototypes,1,2,walters_27152,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,2,1,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+16,8,2,1,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,2,0,walters_38328,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,2,1,Explicit prototypes,2,0,zvoda_work_58,Russian,Ethiopian
+16,8,2,1,Explicit prototypes,2,1,walters_342,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+16,8,2,1,Explicit prototypes,2,1,walters_6357,Ethiopian,Russian
+16,8,2,1,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+16,8,2,1,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+16,8,2,1,Explicit prototypes,2,2,walters_40130,Russian,Russian
+16,8,2,1,Explicit prototypes,2,2,walters_5751,Ethiopian,Ethiopian
+16,8,2,1,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,1,Hopfield shared,1,2,walters_27152,Ethiopian,Unknown
+16,8,2,1,Hopfield shared,1,2,walters_40130,Russian,Russian
+16,8,2,1,Hopfield shared,1,2,walters_5751,Ethiopian,Ethiopian
+16,8,2,1,Hopfield shared,1,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,1,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,2,1,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+16,8,2,1,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,2,1,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,1,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,2,1,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,2,1,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,1,Recall + 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,2,1,Recall + 1-NN,0,1,zvoda_work_90,Russian,Ethiopian
+16,8,2,1,Recall + 1-NN,0,2,walters_27152,Ethiopian,Unknown
+16,8,2,1,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,2,1,Recall + 1-NN,0,2,walters_5751,Ethiopian,Unknown
+16,8,2,1,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,2,2,Direct 1-NN,0,0,walters_10196,Russian,Russian
+16,8,2,2,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,2,Direct 1-NN,0,0,walters_38328,Ethiopian,Unknown
+16,8,2,2,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,2,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,2,2,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,2,2,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,2,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,2,2,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,2,2,Direct 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,2,2,Direct 1-NN,0,2,walters_40130,Russian,Russian
+16,8,2,2,Direct 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,2,2,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,1,0,walters_10196,Russian,Unknown
+16,8,2,2,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,2,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,1,0,walters_40501,Ethiopian,Unknown
+16,8,2,2,Explicit prototypes,1,0,zvoda_work_58,Russian,Russian
+16,8,2,2,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+16,8,2,2,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+16,8,2,2,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+16,8,2,2,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,2,2,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,2,2,Explicit prototypes,1,2,walters_5751,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+16,8,2,2,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,2,2,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,2,0,zvoda_work_58,Russian,Russian
+16,8,2,2,Explicit prototypes,2,1,walters_342,Ethiopian,Unknown
+16,8,2,2,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+16,8,2,2,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+16,8,2,2,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+16,8,2,2,Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,2,2,walters_40130,Russian,Russian
+16,8,2,2,Explicit prototypes,2,2,walters_5751,Ethiopian,Russian
+16,8,2,2,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,2,2,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,2,2,Recall + 1-NN,0,1,walters_342,Ethiopian,Unknown
+16,8,2,2,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,2,2,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,2,2,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,2,2,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,2,2,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+16,8,3,0,Direct 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,0,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,0,Direct 1-NN,0,0,walters_38328,Ethiopian,Ethiopian
+16,8,3,0,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,0,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,0,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,3,0,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,0,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,0,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,3,0,Explicit prototypes,1,0,walters_10196,Russian,Unknown
+16,8,3,0,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+16,8,3,0,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,1,0,zvoda_work_58,Russian,Russian
+16,8,3,0,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+16,8,3,0,Explicit prototypes,1,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,3,0,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+16,8,3,0,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+16,8,3,0,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,3,0,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+16,8,3,0,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,2,1,walters_4308,Russian,Unknown
+16,8,3,0,Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,0,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+16,8,3,0,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,0,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+16,8,3,0,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,3,0,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,0,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,0,Recall + 1-NN,0,1,walters_342,Ethiopian,Unknown
+16,8,3,0,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,0,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+16,8,3,0,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,3,1,Direct 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,1,Direct 1-NN,0,0,walters_30807,Ethiopian,Unknown
+16,8,3,1,Direct 1-NN,0,0,walters_38328,Ethiopian,Ethiopian
+16,8,3,1,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,1,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,1,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,3,1,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,1,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,1,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,3,1,Explicit prototypes,1,0,walters_10196,Russian,Unknown
+16,8,3,1,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+16,8,3,1,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,1,0,zvoda_work_58,Russian,Unknown
+16,8,3,1,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+16,8,3,1,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+16,8,3,1,Explicit prototypes,1,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,3,1,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+16,8,3,1,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+16,8,3,1,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,3,1,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+16,8,3,1,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+16,8,3,1,Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,1,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+16,8,3,1,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,1,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+16,8,3,1,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,3,1,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,1,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,1,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,3,1,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,1,Recall + 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,1,Recall + 1-NN,0,1,zvoda_work_90,Russian,Ethiopian
+16,8,3,2,Direct 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,2,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,2,Direct 1-NN,0,0,walters_38328,Ethiopian,Unknown
+16,8,3,2,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,2,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,2,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+16,8,3,2,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,2,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,2,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,3,2,Explicit prototypes,1,0,walters_10196,Russian,Unknown
+16,8,3,2,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+16,8,3,2,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,1,0,zvoda_work_58,Russian,Unknown
+16,8,3,2,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+16,8,3,2,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+16,8,3,2,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+16,8,3,2,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+16,8,3,2,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+16,8,3,2,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+16,8,3,2,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+16,8,3,2,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+16,8,3,2,Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+16,8,3,2,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+16,8,3,2,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+16,8,3,2,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+16,8,3,2,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+16,8,3,2,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+16,8,3,2,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+16,8,3,2,Recall + 1-NN,0,1,walters_342,Ethiopian,Unknown
+16,8,3,2,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+16,8,3,2,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+16,8,3,2,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+16,8,4,0,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+16,8,4,0,Direct 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,0,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+16,8,4,0,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,0,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+16,8,4,0,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,4,0,Explicit prototypes,1,2,walters_5751,Ethiopian,Russian
+16,8,4,0,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Unknown
+16,8,4,0,Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+16,8,4,0,Explicit prototypes,2,2,walters_40130,Russian,Russian
+16,8,4,0,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+16,8,4,0,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,0,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,4,0,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,0,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,4,0,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+16,8,4,1,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+16,8,4,1,Direct 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,1,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+16,8,4,1,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,1,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+16,8,4,1,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,4,1,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+16,8,4,1,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,1,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+16,8,4,1,Explicit prototypes,2,2,walters_40130,Russian,Russian
+16,8,4,1,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+16,8,4,1,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,1,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,4,1,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,1,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,4,1,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+16,8,4,2,Direct 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,4,2,Direct 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,2,Direct 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,4,2,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,2,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+16,8,4,2,Explicit prototypes,1,2,walters_40130,Russian,Russian
+16,8,4,2,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+16,8,4,2,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Unknown
+16,8,4,2,Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+16,8,4,2,Explicit prototypes,2,2,walters_40130,Russian,Russian
+16,8,4,2,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+16,8,4,2,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+16,8,4,2,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+16,8,4,2,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+16,8,4,2,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+16,8,4,2,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+32,16,2,0,Direct 1-NN,0,0,walters_10196,Russian,Ethiopian
+32,16,2,0,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,0,Direct 1-NN,0,0,walters_38328,Ethiopian,Unknown
+32,16,2,0,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,0,Direct 1-NN,0,0,zvoda_work_58,Russian,Ethiopian
+32,16,2,0,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,0,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,0,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+32,16,2,0,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,0,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+32,16,2,0,Direct 1-NN,0,2,walters_40130,Russian,Russian
+32,16,2,0,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+32,16,2,0,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,1,0,walters_10196,Russian,Ethiopian
+32,16,2,0,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,1,0,walters_38328,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,1,0,walters_40501,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,1,0,zvoda_work_58,Russian,Ethiopian
+32,16,2,0,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+32,16,2,0,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,2,0,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+32,16,2,0,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,2,0,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,2,0,Explicit prototypes,1,2,walters_5751,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,2,0,walters_10196,Russian,Russian
+32,16,2,0,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+32,16,2,0,Explicit prototypes,2,1,walters_342,Ethiopian,Russian
+32,16,2,0,Explicit prototypes,2,1,walters_4308,Russian,Russian
+32,16,2,0,Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,2,1,zvoda_work_90,Russian,Unknown
+32,16,2,0,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+32,16,2,0,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,2,0,Explicit prototypes,2,2,walters_5751,Ethiopian,Ethiopian
+32,16,2,0,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Unknown
+32,16,2,0,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,2,0,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,2,0,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,0,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,0,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,0,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+32,16,2,0,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,2,0,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+32,16,2,1,Direct 1-NN,0,0,walters_10196,Russian,Russian
+32,16,2,1,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,1,Direct 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,2,1,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,1,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,2,1,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,1,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,1,Direct 1-NN,0,1,walters_6357,Ethiopian,Unknown
+32,16,2,1,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,1,Direct 1-NN,0,2,walters_27152,Ethiopian,Ethiopian
+32,16,2,1,Direct 1-NN,0,2,walters_40130,Russian,Ethiopian
+32,16,2,1,Direct 1-NN,0,2,walters_5751,Ethiopian,Ethiopian
+32,16,2,1,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,1,0,walters_10196,Russian,Ethiopian
+32,16,2,1,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+32,16,2,1,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,1,0,zvoda_work_58,Russian,Ethiopian
+32,16,2,1,Explicit prototypes,1,1,walters_342,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,2,1,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,2,1,Explicit prototypes,1,2,walters_27152,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,2,1,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,2,0,walters_10196,Russian,Russian
+32,16,2,1,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+32,16,2,1,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,2,1,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+32,16,2,1,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+32,16,2,1,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+32,16,2,1,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+32,16,2,1,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,2,1,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+32,16,2,1,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,1,Hopfield shared,1,2,walters_27152,Ethiopian,Russian
+32,16,2,1,Hopfield shared,1,2,walters_40130,Russian,Russian
+32,16,2,1,Hopfield shared,1,2,walters_5751,Ethiopian,Russian
+32,16,2,1,Hopfield shared,1,2,zvoda_work_17,Ethiopian,Unknown
+32,16,2,1,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,2,1,Recall + 1-NN,0,0,walters_30807,Ethiopian,Unknown
+32,16,2,1,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,2,1,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,1,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,2,1,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,1,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,1,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,2,1,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,1,Recall + 1-NN,0,2,walters_27152,Ethiopian,Ethiopian
+32,16,2,1,Recall + 1-NN,0,2,walters_40130,Russian,Ethiopian
+32,16,2,1,Recall + 1-NN,0,2,walters_5751,Ethiopian,Ethiopian
+32,16,2,1,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,2,2,Direct 1-NN,0,0,walters_10196,Russian,Russian
+32,16,2,2,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,2,Direct 1-NN,0,0,walters_38328,Ethiopian,Unknown
+32,16,2,2,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,2,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,2,2,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,2,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,2,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+32,16,2,2,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,2,Direct 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,2,2,Direct 1-NN,0,2,walters_40130,Russian,Russian
+32,16,2,2,Direct 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,2,2,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Unknown
+32,16,2,2,Explicit prototypes,1,0,walters_10196,Russian,Russian
+32,16,2,2,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,1,0,zvoda_work_58,Russian,Russian
+32,16,2,2,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,2,2,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+32,16,2,2,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,2,2,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,2,2,Explicit prototypes,1,2,walters_5751,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Unknown
+32,16,2,2,Explicit prototypes,2,0,walters_10196,Russian,Unknown
+32,16,2,2,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,2,0,walters_38328,Ethiopian,Unknown
+32,16,2,2,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+32,16,2,2,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+32,16,2,2,Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+32,16,2,2,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+32,16,2,2,Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,2,2,Explicit prototypes,2,2,walters_5751,Ethiopian,Russian
+32,16,2,2,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,2,2,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,2,2,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,2,2,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,2,2,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,2,2,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+32,16,2,2,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,2,2,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+32,16,3,0,Direct 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,0,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,0,Direct 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,0,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,0,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,0,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,0,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,0,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+32,16,3,0,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,3,0,Explicit prototypes,1,0,walters_10196,Russian,Russian
+32,16,3,0,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,0,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+32,16,3,0,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+32,16,3,0,Explicit prototypes,1,0,zvoda_work_58,Russian,Unknown
+32,16,3,0,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+32,16,3,0,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,3,0,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+32,16,3,0,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,3,0,Explicit prototypes,2,0,walters_10196,Russian,Russian
+32,16,3,0,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,0,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+32,16,3,0,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,3,0,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+32,16,3,0,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+32,16,3,0,Explicit prototypes,2,1,walters_4308,Russian,Unknown
+32,16,3,0,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+32,16,3,0,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+32,16,3,0,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,0,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+32,16,3,0,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,0,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,0,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,0,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,0,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,0,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,3,0,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,3,1,Direct 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,1,Direct 1-NN,0,0,walters_30807,Ethiopian,Unknown
+32,16,3,1,Direct 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,1,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,1,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,1,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,1,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,1,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+32,16,3,1,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,3,1,Explicit prototypes,1,0,walters_10196,Russian,Russian
+32,16,3,1,Explicit prototypes,1,0,walters_30807,Ethiopian,Unknown
+32,16,3,1,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+32,16,3,1,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+32,16,3,1,Explicit prototypes,1,0,zvoda_work_58,Russian,Russian
+32,16,3,1,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+32,16,3,1,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,3,1,Explicit prototypes,1,1,walters_6357,Ethiopian,Ethiopian
+32,16,3,1,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,3,1,Explicit prototypes,2,0,walters_10196,Russian,Russian
+32,16,3,1,Explicit prototypes,2,0,walters_30807,Ethiopian,Unknown
+32,16,3,1,Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+32,16,3,1,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,3,1,Explicit prototypes,2,0,zvoda_work_58,Russian,Russian
+32,16,3,1,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+32,16,3,1,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+32,16,3,1,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+32,16,3,1,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+32,16,3,1,Hopfield classwise,1,1,walters_342,Ethiopian,Ethiopian
+32,16,3,1,Hopfield classwise,1,1,walters_4308,Russian,Ethiopian
+32,16,3,1,Hopfield classwise,1,1,walters_6357,Ethiopian,Unknown
+32,16,3,1,Hopfield classwise,1,1,zvoda_work_90,Russian,Russian
+32,16,3,1,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,1,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+32,16,3,1,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,1,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,1,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,1,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,1,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,1,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,3,1,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,3,2,Direct 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,2,Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,2,Direct 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,2,Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,2,Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,2,Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,2,Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,2,Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+32,16,3,2,Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,3,2,Explicit prototypes,1,0,walters_10196,Russian,Russian
+32,16,3,2,Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,2,Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+32,16,3,2,Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+32,16,3,2,Explicit prototypes,1,0,zvoda_work_58,Russian,Unknown
+32,16,3,2,Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+32,16,3,2,Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+32,16,3,2,Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+32,16,3,2,Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+32,16,3,2,Explicit prototypes,2,0,walters_10196,Russian,Russian
+32,16,3,2,Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+32,16,3,2,Explicit prototypes,2,0,walters_38328,Ethiopian,Unknown
+32,16,3,2,Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+32,16,3,2,Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+32,16,3,2,Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+32,16,3,2,Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+32,16,3,2,Explicit prototypes,2,1,walters_6357,Ethiopian,Unknown
+32,16,3,2,Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+32,16,3,2,Recall + 1-NN,0,0,walters_10196,Russian,Russian
+32,16,3,2,Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+32,16,3,2,Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+32,16,3,2,Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+32,16,3,2,Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+32,16,3,2,Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+32,16,3,2,Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+32,16,3,2,Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+32,16,3,2,Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+32,16,4,0,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+32,16,4,0,Direct 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,0,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+32,16,4,0,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,0,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+32,16,4,0,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,4,0,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+32,16,4,0,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,0,Explicit prototypes,2,2,walters_27152,Ethiopian,Ethiopian
+32,16,4,0,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,4,0,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+32,16,4,0,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,0,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,4,0,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,0,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,4,0,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+32,16,4,1,Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+32,16,4,1,Direct 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,1,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+32,16,4,1,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,1,Explicit prototypes,1,2,walters_27152,Ethiopian,Unknown
+32,16,4,1,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,4,1,Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+32,16,4,1,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,1,Explicit prototypes,2,2,walters_27152,Ethiopian,Unknown
+32,16,4,1,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,4,1,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+32,16,4,1,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+32,16,4,1,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,4,1,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,1,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,4,1,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+32,16,4,2,Direct 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,4,2,Direct 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,2,Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+32,16,4,2,Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Unknown
+32,16,4,2,Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+32,16,4,2,Explicit prototypes,1,2,walters_40130,Russian,Russian
+32,16,4,2,Explicit prototypes,1,2,walters_5751,Ethiopian,Russian
+32,16,4,2,Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Unknown
+32,16,4,2,Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+32,16,4,2,Explicit prototypes,2,2,walters_40130,Russian,Russian
+32,16,4,2,Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+32,16,4,2,Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Russian
+32,16,4,2,Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+32,16,4,2,Recall + 1-NN,0,2,walters_40130,Russian,Russian
+32,16,4,2,Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+32,16,4,2,Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian

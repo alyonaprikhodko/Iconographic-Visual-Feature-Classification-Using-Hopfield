@@ -1,0 +1,16 @@
+representation,kind,noise,direct_correct,hopfield_correct,exact_target,novel_state,converged
+rect_edges,bitflip,0.1,1.0,1.0,1.0,0.0,1.0
+rect_edges,bitflip,0.2,1.0,1.0,1.0,0.0,1.0
+rect_edges,bitflip,0.3,1.0,1.0,1.0,0.0,1.0
+rect_edges,opposite_eye,0.0,0.333,0.333,0.167,0.667,1.0
+rect_edges,stored,0.0,1.0,1.0,1.0,0.0,1.0
+rect_otsu,bitflip,0.1,1.0,1.0,1.0,0.0,1.0
+rect_otsu,bitflip,0.2,1.0,1.0,1.0,0.0,1.0
+rect_otsu,bitflip,0.3,1.0,1.0,1.0,0.0,1.0
+rect_otsu,opposite_eye,0.0,0.667,0.833,0.667,0.167,1.0
+rect_otsu,stored,0.0,1.0,1.0,1.0,0.0,1.0
+square_otsu,bitflip,0.1,1.0,1.0,1.0,0.0,1.0
+square_otsu,bitflip,0.2,1.0,1.0,1.0,0.0,1.0
+square_otsu,bitflip,0.3,1.0,1.0,1.0,0.0,1.0
+square_otsu,opposite_eye,0.0,0.667,0.667,0.667,0.0,1.0
+square_otsu,stored,0.0,1.0,1.0,1.0,0.0,1.0

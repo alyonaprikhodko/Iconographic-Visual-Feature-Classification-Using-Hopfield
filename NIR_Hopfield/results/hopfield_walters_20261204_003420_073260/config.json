@@ -1,0 +1,46 @@
+{
+  "dataset": "walters",
+  "classes": [
+    "Russian",
+    "Ethiopian"
+  ],
+  "seed": 42,
+  "min_groups": 4,
+  "min_support": 2,
+  "min_purity": 0.7,
+  "budgets": [
+    1,
+    2
+  ],
+  "sizes": [
+    [
+      16,
+      8
+    ],
+    [
+      32,
+      16
+    ]
+  ],
+  "repeats": 3,
+  "feature_file": "/content/drive/MyDrive/Colab Notebooks/3sem/Masters Thesis/NIR_Hopfield/data/metadata/walters_features_multiscale.csv",
+  "evaluation": "development",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2"
+  },
+  "python": "3.13.18",
+  "opencv": "4.14.0",
+  "hashes": {
+    "walters_features_multiscale.csv": "9edb696ff2e60deb1b50bb9c7509351eac172b566130effd97df9badc3fd17d2",
+    "walters_historical_candidates.csv": "cec852ef8e0e580d53e24a71985f85969b24dde9f1569e9da74aa3d6f99fd337",
+    "__init__.py": "1e48aa18c54f0401a9a1ec220090464f894f7b03dca9a0e550057074b0e18aae",
+    "evaluation.py": "22774ce6a7198e46da3f640e329953aab59f14ee1c9cb9506120598a8191d080",
+    "experiments.py": "7c6623ecb45ab52562fdfecd7095d22f0f36bbf13df5fd8397eb70890fae022e",
+    "hopfield.py": "c719dceabae1e6cd2a45d03033432ed2a49df170e2448aedc0b2c28e3838f7e1",
+    "preprocessing.py": "b48b9e4e4a13754e79bc17c30d7d23cc5ea1af2eec4095ca773d20f00006a6c9",
+    "prototypes.py": "35320b28e513bad3752b4a1d12a3d31cce35ce98fb30504e4fc6496babbda093"
+  }
+}

@@ -1,0 +1,135 @@
+method,k,fold,group_id,culture,prediction
+Centered shared + 1-NN,0,0,walters_10196,Russian,Russian
+Centered shared + 1-NN,0,0,walters_30807,Ethiopian,Russian
+Centered shared + 1-NN,0,0,walters_38328,Ethiopian,Russian
+Centered shared + 1-NN,0,0,walters_40501,Ethiopian,Russian
+Centered shared + 1-NN,0,0,zvoda_work_58,Russian,Russian
+Centered shared + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+Centered shared + 1-NN,0,1,walters_4308,Russian,Ethiopian
+Centered shared + 1-NN,0,1,walters_6357,Ethiopian,Russian
+Centered shared + 1-NN,0,1,zvoda_work_90,Russian,Russian
+Centered shared + 1-NN,0,2,walters_27152,Ethiopian,Russian
+Centered shared + 1-NN,0,2,walters_40130,Russian,Russian
+Centered shared + 1-NN,0,2,walters_5751,Ethiopian,Russian
+Centered shared + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian
+Direct 1-NN,0,0,walters_10196,Russian,Russian
+Direct 1-NN,0,0,walters_30807,Ethiopian,Ethiopian
+Direct 1-NN,0,0,walters_38328,Ethiopian,Russian
+Direct 1-NN,0,0,walters_40501,Ethiopian,Russian
+Direct 1-NN,0,0,zvoda_work_58,Russian,Russian
+Direct 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+Direct 1-NN,0,1,walters_4308,Russian,Ethiopian
+Direct 1-NN,0,1,walters_6357,Ethiopian,Ethiopian
+Direct 1-NN,0,1,zvoda_work_90,Russian,Russian
+Direct 1-NN,0,2,walters_27152,Ethiopian,Unknown
+Direct 1-NN,0,2,walters_40130,Russian,Russian
+Direct 1-NN,0,2,walters_5751,Ethiopian,Unknown
+Direct 1-NN,0,2,zvoda_work_17,Ethiopian,Ethiopian
+Exact attractors,0,0,walters_10196,Russian,Ethiopian
+Exact attractors,0,0,walters_30807,Ethiopian,Ethiopian
+Exact attractors,0,0,walters_38328,Ethiopian,Unknown
+Exact attractors,0,0,walters_40501,Ethiopian,Unknown
+Exact attractors,0,0,zvoda_work_58,Russian,Ethiopian
+Exact attractors,0,1,walters_342,Ethiopian,Unknown
+Exact attractors,0,1,walters_4308,Russian,Unknown
+Exact attractors,0,1,walters_6357,Ethiopian,Unknown
+Exact attractors,0,1,zvoda_work_90,Russian,Unknown
+Exact attractors,0,2,walters_27152,Ethiopian,Unknown
+Exact attractors,0,2,walters_40130,Russian,Unknown
+Exact attractors,0,2,walters_5751,Ethiopian,Unknown
+Exact attractors,0,2,zvoda_work_17,Ethiopian,Unknown
+Explicit prototypes,1,0,walters_10196,Russian,Russian
+Explicit prototypes,1,0,walters_30807,Ethiopian,Ethiopian
+Explicit prototypes,1,0,walters_38328,Ethiopian,Russian
+Explicit prototypes,1,0,walters_40501,Ethiopian,Ethiopian
+Explicit prototypes,1,0,zvoda_work_58,Russian,Unknown
+Explicit prototypes,1,1,walters_342,Ethiopian,Ethiopian
+Explicit prototypes,1,1,walters_4308,Russian,Ethiopian
+Explicit prototypes,1,1,walters_6357,Ethiopian,Unknown
+Explicit prototypes,1,1,zvoda_work_90,Russian,Russian
+Explicit prototypes,1,2,walters_27152,Ethiopian,Russian
+Explicit prototypes,1,2,walters_40130,Russian,Russian
+Explicit prototypes,1,2,walters_5751,Ethiopian,Unknown
+Explicit prototypes,1,2,zvoda_work_17,Ethiopian,Ethiopian
+Explicit prototypes,2,0,walters_10196,Russian,Russian
+Explicit prototypes,2,0,walters_30807,Ethiopian,Ethiopian
+Explicit prototypes,2,0,walters_38328,Ethiopian,Russian
+Explicit prototypes,2,0,walters_40501,Ethiopian,Russian
+Explicit prototypes,2,0,zvoda_work_58,Russian,Unknown
+Explicit prototypes,2,1,walters_342,Ethiopian,Ethiopian
+Explicit prototypes,2,1,walters_4308,Russian,Ethiopian
+Explicit prototypes,2,1,walters_6357,Ethiopian,Ethiopian
+Explicit prototypes,2,1,zvoda_work_90,Russian,Russian
+Explicit prototypes,2,2,walters_27152,Ethiopian,Russian
+Explicit prototypes,2,2,walters_40130,Russian,Russian
+Explicit prototypes,2,2,walters_5751,Ethiopian,Unknown
+Explicit prototypes,2,2,zvoda_work_17,Ethiopian,Ethiopian
+HOG + SVM,0,0,walters_10196,Russian,Russian
+HOG + SVM,0,0,walters_30807,Ethiopian,Ethiopian
+HOG + SVM,0,0,walters_38328,Ethiopian,Unknown
+HOG + SVM,0,0,walters_40501,Ethiopian,Russian
+HOG + SVM,0,0,zvoda_work_58,Russian,Unknown
+HOG + SVM,0,1,walters_342,Ethiopian,Ethiopian
+HOG + SVM,0,1,walters_4308,Russian,Ethiopian
+HOG + SVM,0,1,walters_6357,Ethiopian,Ethiopian
+HOG + SVM,0,1,zvoda_work_90,Russian,Ethiopian
+HOG + SVM,0,2,walters_27152,Ethiopian,Ethiopian
+HOG + SVM,0,2,walters_40130,Russian,Russian
+HOG + SVM,0,2,walters_5751,Ethiopian,Ethiopian
+HOG + SVM,0,2,zvoda_work_17,Ethiopian,Ethiopian
+Hopfield classwise,1,1,walters_342,Ethiopian,Unknown
+Hopfield classwise,1,1,walters_4308,Russian,Ethiopian
+Hopfield classwise,1,1,walters_6357,Ethiopian,Ethiopian
+Hopfield classwise,1,1,zvoda_work_90,Russian,Russian
+Majority,0,0,walters_10196,Russian,Ethiopian
+Majority,0,0,walters_30807,Ethiopian,Ethiopian
+Majority,0,0,walters_38328,Ethiopian,Ethiopian
+Majority,0,0,walters_40501,Ethiopian,Ethiopian
+Majority,0,0,zvoda_work_58,Russian,Ethiopian
+Majority,0,1,walters_342,Ethiopian,Ethiopian
+Majority,0,1,walters_4308,Russian,Ethiopian
+Majority,0,1,walters_6357,Ethiopian,Ethiopian
+Majority,0,1,zvoda_work_90,Russian,Ethiopian
+Majority,0,2,walters_27152,Ethiopian,Ethiopian
+Majority,0,2,walters_40130,Russian,Ethiopian
+Majority,0,2,walters_5751,Ethiopian,Ethiopian
+Majority,0,2,zvoda_work_17,Ethiopian,Ethiopian
+Multi-prototype (continuous K-means),0,0,walters_10196,Russian,Russian
+Multi-prototype (continuous K-means),0,0,walters_30807,Ethiopian,Ethiopian
+Multi-prototype (continuous K-means),0,0,walters_38328,Ethiopian,Ethiopian
+Multi-prototype (continuous K-means),0,0,walters_40501,Ethiopian,Russian
+Multi-prototype (continuous K-means),0,0,zvoda_work_58,Russian,Unknown
+Multi-prototype (continuous K-means),0,1,walters_342,Ethiopian,Ethiopian
+Multi-prototype (continuous K-means),0,1,walters_4308,Russian,Ethiopian
+Multi-prototype (continuous K-means),0,1,walters_6357,Ethiopian,Ethiopian
+Multi-prototype (continuous K-means),0,1,zvoda_work_90,Russian,Ethiopian
+Multi-prototype (continuous K-means),0,2,walters_27152,Ethiopian,Unknown
+Multi-prototype (continuous K-means),0,2,walters_40130,Russian,Russian
+Multi-prototype (continuous K-means),0,2,walters_5751,Ethiopian,Unknown
+Multi-prototype (continuous K-means),0,2,zvoda_work_17,Ethiopian,Ethiopian
+Nearest centroid (continuous),0,0,walters_10196,Russian,Unknown
+Nearest centroid (continuous),0,0,walters_30807,Ethiopian,Ethiopian
+Nearest centroid (continuous),0,0,walters_38328,Ethiopian,Unknown
+Nearest centroid (continuous),0,0,walters_40501,Ethiopian,Unknown
+Nearest centroid (continuous),0,0,zvoda_work_58,Russian,Unknown
+Nearest centroid (continuous),0,1,walters_342,Ethiopian,Ethiopian
+Nearest centroid (continuous),0,1,walters_4308,Russian,Ethiopian
+Nearest centroid (continuous),0,1,walters_6357,Ethiopian,Unknown
+Nearest centroid (continuous),0,1,zvoda_work_90,Russian,Unknown
+Nearest centroid (continuous),0,2,walters_27152,Ethiopian,Russian
+Nearest centroid (continuous),0,2,walters_40130,Russian,Russian
+Nearest centroid (continuous),0,2,walters_5751,Ethiopian,Unknown
+Nearest centroid (continuous),0,2,zvoda_work_17,Ethiopian,Ethiopian
+Recall + 1-NN,0,0,walters_10196,Russian,Russian
+Recall + 1-NN,0,0,walters_30807,Ethiopian,Russian
+Recall + 1-NN,0,0,walters_38328,Ethiopian,Russian
+Recall + 1-NN,0,0,walters_40501,Ethiopian,Russian
+Recall + 1-NN,0,0,zvoda_work_58,Russian,Russian
+Recall + 1-NN,0,1,walters_342,Ethiopian,Ethiopian
+Recall + 1-NN,0,1,walters_4308,Russian,Ethiopian
+Recall + 1-NN,0,1,walters_6357,Ethiopian,Russian
+Recall + 1-NN,0,1,zvoda_work_90,Russian,Russian
+Recall + 1-NN,0,2,walters_27152,Ethiopian,Russian
+Recall + 1-NN,0,2,walters_40130,Russian,Russian
+Recall + 1-NN,0,2,walters_5751,Ethiopian,Russian
+Recall + 1-NN,0,2,zvoda_work_17,Ethiopian,Russian

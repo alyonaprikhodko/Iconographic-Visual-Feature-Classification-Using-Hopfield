@@ -1,0 +1,9 @@
+image_a,image_b,icon_a,icon_b,reason,phash_distance,sift_inliers,sift_inlier_ratio,decision
+walters_585_01,walters_5524_01,walters_585,walters_5524,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_585_01,walters_10196_00,walters_585,walters_10196,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_585_01,walters_30710_01,walters_585,walters_30710,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_5524_01,walters_10196_00,walters_5524,walters_10196,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_5524_01,walters_30710_01,walters_5524,walters_30710,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_10196_00,walters_30710_01,walters_10196,walters_30710,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_15454_00,walters_28228_01,walters_15454,walters_28228,same_bytes|near_phash,0,0,0.0,exact_duplicate
+walters_19614_00,walters_34661_00,walters_19614,walters_34661,near_phash|geometric_match,2,218,0.9775784753363228,group_for_leakage_prevention

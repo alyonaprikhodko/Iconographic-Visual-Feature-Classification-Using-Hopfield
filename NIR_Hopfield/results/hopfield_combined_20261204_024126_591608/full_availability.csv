@@ -1,0 +1,19 @@
+fold,repeat,groups_per_class,width,height,N,P,alpha,method,k,available,eligible_Ethiopian,eligible_Russian
+0,0,-1,32,16,512,16,0.03125,Hopfield shared,1,False,1.0,0.0
+0,0,-1,32,16,512,16,0.03125,Hopfield shared,2,False,1.0,0.0
+0,0,-1,32,16,512,16,0.03125,Hopfield classwise,1,False,0.0,0.0
+0,0,-1,32,16,512,16,0.03125,Hopfield classwise,2,False,0.0,0.0
+0,0,-1,32,16,512,16,0.03125,Explicit prototypes,1,True,,
+0,0,-1,32,16,512,16,0.03125,Explicit prototypes,2,True,,
+1,0,-1,32,16,512,18,0.03515625,Hopfield shared,1,False,1.0,0.0
+1,0,-1,32,16,512,18,0.03515625,Hopfield shared,2,False,1.0,0.0
+1,0,-1,32,16,512,18,0.03515625,Hopfield classwise,1,True,1.0,1.0
+1,0,-1,32,16,512,18,0.03515625,Hopfield classwise,2,False,1.0,1.0
+1,0,-1,32,16,512,18,0.03515625,Explicit prototypes,1,True,,
+1,0,-1,32,16,512,18,0.03515625,Explicit prototypes,2,True,,
+2,0,-1,32,16,512,18,0.03515625,Hopfield shared,1,False,0.0,0.0
+2,0,-1,32,16,512,18,0.03515625,Hopfield shared,2,False,0.0,0.0
+2,0,-1,32,16,512,18,0.03515625,Hopfield classwise,1,False,0.0,0.0
+2,0,-1,32,16,512,18,0.03515625,Hopfield classwise,2,False,0.0,0.0
+2,0,-1,32,16,512,18,0.03515625,Explicit prototypes,1,True,,
+2,0,-1,32,16,512,18,0.03515625,Explicit prototypes,2,True,,

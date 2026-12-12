@@ -1,0 +1,9 @@
+fold,attractor_id,label,support,purity,class_counts,accepted,stored_pattern,inverted_pattern,nearest_train_similarity,nearest_train_class
+0,0,Russian,4,0.5,"{'Russian': 2, 'Ethiopian': 2}",False,False,False,0.87109375,Russian
+0,1,Russian,2,1.0,{'Russian': 2},True,False,False,0.86328125,Russian
+0,2,Ethiopian,4,0.5,"{'Ethiopian': 2, 'Russian': 2}",False,False,False,0.94140625,Russian
+0,3,Ethiopian,1,1.0,{'Ethiopian': 1},False,False,False,0.93359375,Russian
+1,0,Ethiopian,7,0.5714285714285714,"{'Ethiopian': 4, 'Russian': 3}",False,False,False,0.974609375,Russian
+1,1,Russian,3,0.6666666666666666,"{'Ethiopian': 1, 'Russian': 2}",False,False,False,0.875,Russian
+2,0,Ethiopian,6,0.6666666666666666,"{'Ethiopian': 4, 'Russian': 2}",False,False,False,0.970703125,Russian
+2,1,Russian,3,0.6666666666666666,"{'Russian': 2, 'Ethiopian': 1}",False,False,False,0.814453125,Russian

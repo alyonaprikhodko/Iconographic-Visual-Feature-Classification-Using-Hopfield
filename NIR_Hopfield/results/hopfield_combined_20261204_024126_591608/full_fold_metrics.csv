@@ -1,0 +1,63 @@
+fold,method,k,level,n,accuracy,balanced_accuracy,macro_f1,coverage,selective_accuracy
+0,Centered shared + 1-NN,0,eye,10,0.4,0.5,0.2857142857142857,1.0,0.4
+0,Direct 1-NN,0,eye,10,0.6,0.6666666666666666,0.5833333333333333,1.0,0.6
+0,Exact attractors,0,eye,10,0.3,0.25,0.23076923076923078,0.7,0.42857142857142855
+0,Explicit prototypes,1,eye,10,0.7,0.7083333333333333,0.696969696969697,1.0,0.7
+0,Explicit prototypes,2,eye,10,0.5,0.5416666666666666,0.4949494949494949,1.0,0.5
+0,HOG + SVM,0,eye,10,0.6,0.625,0.6,1.0,0.6
+0,Majority,0,eye,10,0.6,0.5,0.375,1.0,0.6
+0,Multi-prototype (continuous K-means),0,eye,10,0.7,0.7083333333333333,0.696969696969697,1.0,0.7
+0,Nearest centroid (continuous),0,eye,10,0.6,0.5833333333333333,0.5833333333333333,1.0,0.6
+0,Recall + 1-NN,0,eye,10,0.4,0.5,0.2857142857142857,1.0,0.4
+1,Centered shared + 1-NN,0,eye,8,0.5,0.5,0.5,1.0,0.5
+1,Direct 1-NN,0,eye,8,0.75,0.75,0.7333333333333334,1.0,0.75
+1,Exact attractors,0,eye,8,0.125,0.125,0.2,0.125,1.0
+1,Explicit prototypes,1,eye,8,0.625,0.625,0.6190476190476191,1.0,0.625
+1,Explicit prototypes,2,eye,8,0.75,0.75,0.7333333333333334,1.0,0.75
+1,HOG + SVM,0,eye,8,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Hopfield classwise,1,eye,8,0.625,0.625,0.6666666666666666,0.875,0.7142857142857143
+1,Majority,0,eye,8,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Multi-prototype (continuous K-means),0,eye,8,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Nearest centroid (continuous),0,eye,8,0.5,0.5,0.4666666666666667,1.0,0.5
+1,Recall + 1-NN,0,eye,8,0.5,0.5,0.5,1.0,0.5
+2,Centered shared + 1-NN,0,eye,8,0.25,0.5,0.2,1.0,0.25
+2,Direct 1-NN,0,eye,8,0.75,0.8333333333333333,0.7333333333333334,1.0,0.75
+2,Exact attractors,0,eye,8,0.0,0.0,0.0,0.0,
+2,Explicit prototypes,1,eye,8,0.625,0.75,0.6190476190476191,1.0,0.625
+2,Explicit prototypes,2,eye,8,0.625,0.75,0.6190476190476191,1.0,0.625
+2,HOG + SVM,0,eye,8,1.0,1.0,1.0,1.0,1.0
+2,Majority,0,eye,8,0.75,0.5,0.42857142857142855,1.0,0.75
+2,Multi-prototype (continuous K-means),0,eye,8,0.75,0.8333333333333333,0.7333333333333334,1.0,0.75
+2,Nearest centroid (continuous),0,eye,8,0.625,0.75,0.6190476190476191,1.0,0.625
+2,Recall + 1-NN,0,eye,8,0.25,0.5,0.2,1.0,0.25
+0,Centered shared + 1-NN,0,group,5,0.4,0.5,0.2857142857142857,1.0,0.4
+0,Direct 1-NN,0,group,5,0.6,0.6666666666666666,0.5833333333333333,1.0,0.6
+0,Exact attractors,0,group,5,0.2,0.16666666666666666,0.16666666666666666,0.6,0.3333333333333333
+0,Explicit prototypes,1,group,5,0.6,0.5833333333333333,0.65,0.8,0.75
+0,Explicit prototypes,2,group,5,0.4,0.41666666666666663,0.45,0.8,0.5
+0,HOG + SVM,0,group,5,0.4,0.41666666666666663,0.5,0.6,0.6666666666666666
+0,Majority,0,group,5,0.6,0.5,0.375,1.0,0.6
+0,Multi-prototype (continuous K-means),0,group,5,0.6,0.5833333333333333,0.65,0.8,0.75
+0,Nearest centroid (continuous),0,group,5,0.2,0.16666666666666666,0.25,0.2,1.0
+0,Recall + 1-NN,0,group,5,0.4,0.5,0.2857142857142857,1.0,0.4
+1,Centered shared + 1-NN,0,group,4,0.5,0.5,0.5,1.0,0.5
+1,Direct 1-NN,0,group,4,0.75,0.75,0.7333333333333334,1.0,0.75
+1,Exact attractors,0,group,4,0.0,0.0,0.0,0.0,
+1,Explicit prototypes,1,group,4,0.5,0.5,0.5833333333333333,0.75,0.6666666666666666
+1,Explicit prototypes,2,group,4,0.75,0.75,0.7333333333333334,1.0,0.75
+1,HOG + SVM,0,group,4,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Hopfield classwise,1,group,4,0.5,0.5,0.5833333333333333,0.75,0.6666666666666666
+1,Majority,0,group,4,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Multi-prototype (continuous K-means),0,group,4,0.5,0.5,0.3333333333333333,1.0,0.5
+1,Nearest centroid (continuous),0,group,4,0.25,0.25,0.25,0.5,0.5
+1,Recall + 1-NN,0,group,4,0.5,0.5,0.5,1.0,0.5
+2,Centered shared + 1-NN,0,group,4,0.25,0.5,0.2,1.0,0.25
+2,Direct 1-NN,0,group,4,0.5,0.6666666666666666,0.75,0.5,1.0
+2,Exact attractors,0,group,4,0.0,0.0,0.0,0.0,
+2,Explicit prototypes,1,group,4,0.5,0.6666666666666666,0.5833333333333333,0.75,0.6666666666666666
+2,Explicit prototypes,2,group,4,0.5,0.6666666666666666,0.5833333333333333,0.75,0.6666666666666666
+2,HOG + SVM,0,group,4,1.0,1.0,1.0,1.0,1.0
+2,Majority,0,group,4,0.75,0.5,0.42857142857142855,1.0,0.75
+2,Multi-prototype (continuous K-means),0,group,4,0.5,0.6666666666666666,0.75,0.5,1.0
+2,Nearest centroid (continuous),0,group,4,0.5,0.6666666666666666,0.5833333333333333,0.75,0.6666666666666666
+2,Recall + 1-NN,0,group,4,0.25,0.5,0.2,1.0,0.25

@@ -1,0 +1,76 @@
+icon_id,image_id,culture,faces_detected,status
+walters_342,walters_342_00,Ethiopian,0,no_face
+walters_342,walters_342_01,Ethiopian,0,no_face
+walters_342,walters_342_02,Ethiopian,0,no_face
+walters_342,walters_342_05,Ethiopian,0,no_face
+walters_342,walters_342_06,Ethiopian,0,no_face
+walters_342,walters_342_07,Ethiopian,0,no_face
+walters_585,walters_585_00,Russian,0,no_face
+walters_585,walters_585_01,Russian,0,no_face
+walters_585,walters_585_02,Russian,0,no_face
+walters_687,walters_687_01,Russian,0,no_face
+walters_1338,walters_1338_03,Russian,0,no_face
+walters_1349,walters_1349_01,Russian,0,no_face
+walters_1349,walters_1349_02,Russian,0,no_face
+walters_4001,walters_4001_03,Orthodox Eastern,0,no_face
+walters_4001,walters_4001_04,Orthodox Eastern,0,no_face
+walters_4292,walters_4292_00,Orthodox Eastern,0,no_face
+walters_4308,walters_4308_00,Russian,0,no_face
+walters_5524,walters_5524_00,Russian,0,no_face
+walters_5524,walters_5524_01,Russian,0,no_face
+walters_5524,walters_5524_02,Russian,0,no_face
+walters_5751,walters_5751_00,Ethiopian,0,no_face
+walters_5751,walters_5751_01,Ethiopian,0,no_face
+walters_6357,walters_6357_00,Ethiopian,0,no_face
+walters_6357,walters_6357_01,Ethiopian,0,no_face
+walters_8051,walters_8051_00,Italian,0,no_face
+walters_9120,walters_9120_00,Byzantine,0,no_face
+walters_9120,walters_9120_03,Byzantine,0,no_face
+walters_9729,walters_9729_00,Orthodox Eastern,0,no_face
+walters_9729,walters_9729_01,Orthodox Eastern,0,no_face
+walters_10196,walters_10196_00,Russian,0,no_face
+walters_10196,walters_10196_01,Russian,0,no_face
+walters_15454,walters_15454_00,Cypriot,0,no_face
+walters_16958,walters_16958_00,Russian,0,no_face
+walters_17860,walters_17860_00,Orthodox Eastern,1,ok
+walters_19614,walters_19614_00,Orthodox,0,no_face
+walters_20093,walters_20093_01,Russian,0,no_face
+walters_23687,walters_23687_01,Russian,0,no_face
+walters_24703,walters_24703_00,Orthodox,1,ok
+walters_25828,walters_25828_00,Russian,0,no_face
+walters_25828,walters_25828_02,Russian,0,no_face
+walters_25828,walters_25828_03,Russian,0,no_face
+walters_26601,walters_26601_01,Russian,0,no_face
+walters_26871,walters_26871_00,Italian,0,no_face
+walters_27152,walters_27152_00,Ethiopian,0,no_face
+walters_27152,walters_27152_03,Ethiopian,0,no_face
+walters_28077,walters_28077_01,Italian,0,no_face
+walters_28077,walters_28077_03,Italian,0,no_face
+walters_28228,walters_28228_00,Orthodox Eastern,0,no_face
+walters_28228,walters_28228_01,Orthodox Eastern,0,no_face
+walters_28228,walters_28228_02,Orthodox Eastern,0,no_face
+walters_30710,walters_30710_00,Russian,0,no_face
+walters_30710,walters_30710_01,Russian,0,no_face
+walters_30710,walters_30710_02,Russian,0,no_face
+walters_30807,walters_30807_00,Ethiopian,0,no_face
+walters_30807,walters_30807_01,Ethiopian,0,no_face
+walters_33973,walters_33973_00,Orthodox Eastern,0,no_face
+walters_33973,walters_33973_03,Orthodox Eastern,0,no_face
+walters_33973,walters_33973_04,Orthodox Eastern,0,no_face
+walters_34661,walters_34661_00,Russian,0,no_face
+walters_35213,walters_35213_01,Orthodox,0,no_face
+walters_37289,walters_37289_02,Russian,0,no_face
+walters_37557,walters_37557_00,Orthodox,1,ok
+walters_37749,walters_37749_01,Italian,0,no_face
+walters_37749,walters_37749_02,Italian,0,no_face
+walters_38328,walters_38328_00,Ethiopian,0,no_face
+walters_38328,walters_38328_01,Ethiopian,0,no_face
+walters_38328,walters_38328_03,Ethiopian,0,no_face
+walters_38927,walters_38927_00,,0,no_face
+walters_39354,walters_39354_01,Byzantine,0,no_face
+walters_39354,walters_39354_02,Byzantine,0,no_face
+walters_39354,walters_39354_03,Byzantine,0,no_face
+walters_40130,walters_40130_00,Russian,1,ok
+walters_40501,walters_40501_00,Ethiopian,0,no_face
+walters_40501,walters_40501_01,Ethiopian,0,no_face
+walters_40760,walters_40760_00,Russian,0,no_face

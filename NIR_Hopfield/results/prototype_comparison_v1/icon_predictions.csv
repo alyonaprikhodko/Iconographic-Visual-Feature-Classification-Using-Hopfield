@@ -1,0 +1,40 @@
+method,k,fold,icon_id,group_id,culture,prediction
+Direct 1-NN,0,0,walters_30710,walters_10196,Russian,Ethiopian
+Direct 1-NN,0,0,walters_30807,walters_30807,Ethiopian,Ethiopian
+Direct 1-NN,0,0,walters_342,walters_342,Ethiopian,Russian
+Direct 1-NN,0,0,walters_40130,walters_40130,Russian,Ethiopian
+Direct 1-NN,0,0,walters_5524,walters_10196,Russian,Unknown
+Direct 1-NN,0,0,walters_585,walters_10196,Russian,Ethiopian
+Direct 1-NN,0,1,walters_27152,walters_27152,Ethiopian,Russian
+Direct 1-NN,0,1,walters_4308,walters_4308,Russian,Russian
+Direct 1-NN,0,1,walters_5751,walters_5751,Ethiopian,Unknown
+Direct 1-NN,0,1,walters_6357,walters_6357,Ethiopian,Ethiopian
+Direct 1-NN,0,2,walters_34661,walters_19614,Russian,Russian
+Direct 1-NN,0,2,walters_38328,walters_38328,Ethiopian,Unknown
+Direct 1-NN,0,2,walters_40501,walters_40501,Ethiopian,Russian
+Explicit binary prototypes,1,0,walters_30710,walters_10196,Russian,Ethiopian
+Explicit binary prototypes,1,0,walters_30807,walters_30807,Ethiopian,Ethiopian
+Explicit binary prototypes,1,0,walters_342,walters_342,Ethiopian,Russian
+Explicit binary prototypes,1,0,walters_40130,walters_40130,Russian,Ethiopian
+Explicit binary prototypes,1,0,walters_5524,walters_10196,Russian,Unknown
+Explicit binary prototypes,1,0,walters_585,walters_10196,Russian,Ethiopian
+Explicit binary prototypes,1,1,walters_27152,walters_27152,Ethiopian,Russian
+Explicit binary prototypes,1,1,walters_4308,walters_4308,Russian,Ethiopian
+Explicit binary prototypes,1,1,walters_5751,walters_5751,Ethiopian,Russian
+Explicit binary prototypes,1,1,walters_6357,walters_6357,Ethiopian,Unknown
+Explicit binary prototypes,1,2,walters_34661,walters_19614,Russian,Ethiopian
+Explicit binary prototypes,1,2,walters_38328,walters_38328,Ethiopian,Russian
+Explicit binary prototypes,1,2,walters_40501,walters_40501,Ethiopian,Ethiopian
+Explicit binary prototypes,2,0,walters_30710,walters_10196,Russian,Ethiopian
+Explicit binary prototypes,2,0,walters_30807,walters_30807,Ethiopian,Ethiopian
+Explicit binary prototypes,2,0,walters_342,walters_342,Ethiopian,Russian
+Explicit binary prototypes,2,0,walters_40130,walters_40130,Russian,Ethiopian
+Explicit binary prototypes,2,0,walters_5524,walters_10196,Russian,Unknown
+Explicit binary prototypes,2,0,walters_585,walters_10196,Russian,Ethiopian
+Explicit binary prototypes,2,1,walters_27152,walters_27152,Ethiopian,Unknown
+Explicit binary prototypes,2,1,walters_4308,walters_4308,Russian,Russian
+Explicit binary prototypes,2,1,walters_5751,walters_5751,Ethiopian,Unknown
+Explicit binary prototypes,2,1,walters_6357,walters_6357,Ethiopian,Unknown
+Explicit binary prototypes,2,2,walters_34661,walters_19614,Russian,Russian
+Explicit binary prototypes,2,2,walters_38328,walters_38328,Ethiopian,Russian
+Explicit binary prototypes,2,2,walters_40501,walters_40501,Ethiopian,Russian

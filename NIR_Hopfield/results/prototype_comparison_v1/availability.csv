@@ -1,0 +1,22 @@
+fold,method,k,available,n_validation,eligible_Ethiopian,eligible_Russian
+0,Direct 1-NN,0,True,12,,
+0,Explicit binary prototypes,1,True,12,,
+0,Hopfield shared prototypes,1,False,12,1.0,0.0
+0,Hopfield classwise prototypes,1,False,12,2.0,0.0
+0,Explicit binary prototypes,2,True,12,,
+0,Hopfield shared prototypes,2,False,12,1.0,0.0
+0,Hopfield classwise prototypes,2,False,12,2.0,0.0
+1,Direct 1-NN,0,True,8,,
+1,Explicit binary prototypes,1,True,8,,
+1,Hopfield shared prototypes,1,False,8,0.0,0.0
+1,Hopfield classwise prototypes,1,False,8,0.0,0.0
+1,Explicit binary prototypes,2,True,8,,
+1,Hopfield shared prototypes,2,False,8,0.0,0.0
+1,Hopfield classwise prototypes,2,False,8,0.0,0.0
+2,Direct 1-NN,0,True,6,,
+2,Explicit binary prototypes,1,True,6,,
+2,Hopfield shared prototypes,1,False,6,0.0,0.0
+2,Hopfield classwise prototypes,1,False,6,0.0,0.0
+2,Explicit binary prototypes,2,True,6,,
+2,Hopfield shared prototypes,2,False,6,0.0,0.0
+2,Hopfield classwise prototypes,2,False,6,0.0,0.0

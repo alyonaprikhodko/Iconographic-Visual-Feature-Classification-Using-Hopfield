@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "budgets": [
+    1,
+    2
+  ],
+  "min_support": 2,
+  "min_purity": 0.7,
+  "n_splits": 3,
+  "representation": "32x16 Otsu",
+  "evaluation": "development only"
+}
